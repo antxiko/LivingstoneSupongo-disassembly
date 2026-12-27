@@ -1,0 +1,51 @@
+# Generado por tools/anota.py a partir de src/lector.mano. No se edita.
+B 0xE045 =====  El lector: el juego, de la cinta a la memoria, del final al principio  =====
+L 0xE045 lector Lee los 40.961 bytes de 0xE000 hacia abajo y arranca el juego
+L 0xE056 lee_byte Un byte de la cinta, a su sitio
+L 0xE06A pinta_borde Cambia el color del borde
+L 0xE07E espera_principio 200 bytes de guia y luego hasta el primer 0
+L 0xE080 guia Los 200 bytes
+L 0xE087 busca_cero Hasta el primer 0
+L 0xE08E enciende_motor Arranca el motor de la cinta
+L 0xE093 para_motor Para el motor de la cinta
+L 0xE098 pon_borde Escribe A en el registro 7 del VDP: el color del borde
+L 0xE09F mira_opera Si en la pantalla pone OPERA, pone el truco
+L 0xE0A8 otra_letra Las cinco letras
+D 0xE0BA 0xE0C0 opera Lo que tiene que poner en la pantalla
+C 0xe046 arranca el motor de la cinta
+C 0xe04c 200 bytes de guia y luego hasta el primer 0
+C 0xe053 el ultimo byte del juego
+C 0xe056 40.961 bytes
+C 0xe059 lee un byte de la cinta
+C 0xe05f donde toca
+C 0xe062 los bytes pares y los impares, de dos colores
+C 0xe064 rojo oscuro
+C 0xe066 cambia el color del borde
+C 0xe068 blanco
+C 0xe06a escribe A en el registro 7 del VDP
+C 0xe06d hacia abajo
+C 0xe06f uno menos
+C 0xe072 un byte de la cinta, a su sitio
+C 0xe074 para el motor de la cinta
+C 0xe077 si en la pantalla pone OPERA, pone el truco
+C 0xe07d la direccion de arranque del juego, 0x4012
+C 0xe07e 200 bytes
+C 0xe081 lee un byte de la cinta
+C 0xe087 lee un byte de la cinta
+C 0xe08a es la marca?
+C 0xe08b hasta el primer 0
+C 0xe08e bit 4 del puerto C a 0
+C 0xe090 el motor de la cinta
+C 0xe093 bit 4 del puerto C a 1
+C 0xe095 el motor de la cinta
+C 0xe098 el color
+C 0xe09a registro 7
+C 0xe09c al VDP: direccion o registro
+C 0xe09f cinco letras
+C 0xe0a1 OPERA
+C 0xe0a5 en SCREEN 1, la primera fila, desde la columna 2
+C 0xe0a8 lo que hay en la pantalla
+C 0xe0ab la misma?
+C 0xe0ae no: sin truco
+C 0xe0b4 0xB4FF, en el juego
+C 0xe0b7 un 0: las vidas no se acaban

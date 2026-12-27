@@ -1,0 +1,98 @@
+0x4012  # el lector salta a lo que hay en 0x4002
+0xC151  # rutina del tipo 0 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xBECA  # rutina del tipo 1 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xBF0E  # rutina del tipo 2 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xBF2E  # rutina del tipo 3 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC0B5  # rutina del tipo 5 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xBF63  # rutina del tipo 6 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC0D9  # rutina del tipo 7 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC1B6  # rutina del tipo 8 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC33A  # rutina del tipo 9 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC3C2  # rutina del tipo 10 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xCE59  # rutina del tipo 11 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC3E3  # rutina del tipo 24 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC413  # rutina del tipo 25 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC41E  # rutina del tipo 34 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC447  # rutina del tipo 35 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC450  # rutina del tipo 39 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC49B  # rutina del tipo 46 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xC4D2  # rutina del tipo 51 (tabla 0xA5C8, jp (hl) de 0xBEC9)
+0xB724  # rutina de la sala 1 (jp (hl) de 0xC8E5)
+0xB72A  # rutina de la sala 2 (jp (hl) de 0xC8E5)
+0xB730  # rutina de la sala 3 (jp (hl) de 0xC8E5)
+0xB736  # rutina de la sala 8 (jp (hl) de 0xC8E5)
+0xB73C  # rutina de la sala 0 (jp (hl) de 0xC8E5)
+0xB742  # rutina de la sala 1 (jp (hl) de 0xC8E5)
+0xB748  # rutina de la sala 42 (jp (hl) de 0xC8E5)
+0xB74E  # rutina de la sala 38 (jp (hl) de 0xC8E5)
+0xB754  # rutina de la sala 37 (jp (hl) de 0xC8E5)
+0xB75A  # rutina de la sala 0 (jp (hl) de 0xC8E5)
+0xB863  # rutina de la sala 0 (jp (hl) de 0xC8E5)
+0xC507  # rutina de la sala 5 (jp (hl) de 0xC8E5)
+0xC529  # rutina de la sala 43 (jp (hl) de 0xC8E5)
+0xC536  # rutina de la sala 52 (jp (hl) de 0xC8E5)
+0xC543  # rutina de la sala 45 (jp (hl) de 0xC8E5)
+0xC54F  # rutina de la sala 35 (jp (hl) de 0xC8E5)
+0xC55B  # rutina de la sala 29 (jp (hl) de 0xC8E5)
+0xC561  # rutina de la sala 30 (jp (hl) de 0xC8E5)
+0xC567  # rutina de la sala 31 (jp (hl) de 0xC8E5)
+0xC56D  # rutina de la sala 32 (jp (hl) de 0xC8E5)
+0xC5CF  # rutina de la sala 13 (jp (hl) de 0xC8E5)
+0xC60E  # rutina de la sala 12 (jp (hl) de 0xC8E5)
+0xC62D  # rutina de la sala 37 (jp (hl) de 0xC8E5)
+0xC675  # rutina de la sala 35 (jp (hl) de 0xC8E5)
+0xC6A1  # rutina de la sala 49 (jp (hl) de 0xC8E5)
+0xC6B0  # rutina de la sala 50 (jp (hl) de 0xC8E5)
+0xC6BF  # rutina de la sala 28 (jp (hl) de 0xC8E5)
+0xC75F  # rutina de la sala 60 (jp (hl) de 0xC8E5)
+0xD26B  # rutina de la sala 4 (jp (hl) de 0xC8E5)
+0xDD38  # rutina de la sala 29 (jp (hl) de 0xC8E5)
+0xD7FC  # 0xD7CC: jp (ix) de 0xD7FA, una fila
+0xD854  # 0xD7C6: jp (ix) de 0xD7FA, una fila del reves
+0xCE7E  # rutina del guion 0xAF09 (jp (hl) de 0xCE67)
+0xCFC4  # rutina del guion 0xAF12 (jp (hl) de 0xCE67)
+0xCFF2  # rutina del guion 0xAF1E (jp (hl) de 0xCE67)
+0xD012  # rutina del guion 0xAF2A (jp (hl) de 0xCE67)
+0xD01E  # rutina del guion 0xAF42 (jp (hl) de 0xCE67)
+0xD024  # rutina del guion 0xAF5A (jp (hl) de 0xCE67)
+0xD02E  # rutina del guion 0xAF72 (jp (hl) de 0xCE67)
+0xD04E  # rutina del guion 0xAF66 (jp (hl) de 0xCE67)
+0xD15D  # rutina del guion 0xAFD8 (jp (hl) de 0xCE67)
+0xD169  # rutina del guion 0xB028 (jp (hl) de 0xCE67)
+0xD1A8  # rutina del guion 0xB127 (jp (hl) de 0xCE67)
+0xD1BA  # rutina del guion 0xB134 (jp (hl) de 0xCE67)
+0xD1CC  # rutina del guion 0xB141 (jp (hl) de 0xCE67)
+0xD228  # rutina del guion 0xAF7E (jp (hl) de 0xCE67)
+0xD2AB  # rutina del guion 0xB14E (jp (hl) de 0xCE67)
+0xCC07  # orden 0 de la partitura (tabla 0xC9A0)
+0xCC11  # orden 2 de la partitura (tabla 0xC9A0)
+0xCC22  # orden 4 de la partitura (tabla 0xC9A0)
+0xCC69  # orden 6 de la partitura (tabla 0xC9A0)
+0xCC8F  # orden 8 de la partitura (tabla 0xC9A0)
+0xCC72  # orden 10 de la partitura (tabla 0xC9A0)
+0xCCAC  # orden 12 de la partitura (tabla 0xC9A0)
+0xCCB7  # orden 14 de la partitura (tabla 0xC9A0)
+0xCCCA  # orden 16 de la partitura (tabla 0xC9A0)
+0xCCDD  # orden 18 de la partitura (tabla 0xC9A0)
+0xCCE9  # orden 20 de la partitura (tabla 0xC9A0)
+0xCD0E  # orden 22 de la partitura (tabla 0xC9A0)
+0xD343  # 0xD4D1: el gancho de la interrupcion, 0xFD9F
+0xCA6D  # 0xD35x: la musica (jp nz de la interrupcion)
+0xC909  # dato +7 de un personaje de tipo 10: jp (hl) de 0xC3E2
+0xC918  # dato +7 de un personaje de tipo 10: jp (hl) de 0xC3E2
+0xCF25  # dato +7 de un personaje de tipo 10: jp (hl) de 0xC3E2
+0xCF2D  # dato +7 de un personaje de tipo 10: jp (hl) de 0xC3E2
+0xCF35  # dato +7 de un personaje de tipo 10: jp (hl) de 0xC3E2
+0xCF3B  # dato +7 de un personaje de tipo 10: jp (hl) de 0xC3E2
+0xD0BF  # rutina del guion 0xAFA2
+0xD0FB  # rutina de los guiones 0xAF87 y 0xAFB4
+0xD118  # rutina del guion 0xAFAB
+0xD127  # rutina del guion 0xAFCF
+0xD12E  # rutina del guion 0xAF90
+0xD150  # rutina del guion 0xAF99
+0xBAE9  # resto: sin llamada, salto ni puntero en todo el juego
+0xBD1A  # resto: sin llamada, salto ni puntero en todo el juego
+0xCDCD  # resto: sin llamada, salto ni puntero en el codigo
+0xCDD7  # resto: sin llamada, salto ni puntero en todo el juego
+0xCE17  # resto: sin llamada, salto ni puntero en todo el juego
+0xD321  # resto: sin llamada, salto ni puntero en todo el juego

@@ -1,0 +1,11 @@
+B 0x9010 =====  El cargador: lo que arranca BLOAD"CAS:",R  =====
+D 0x9000 0x9010 copia_al_reves Un copiador que hace lo contrario, de 0xE000 a 0x9010; no se ejecuta
+L 0x9010 cargador Busca que ranura tiene RAM en 0x4000 y sube el lector a 0xE000
+L 0x9013 otra_ranura Las cuatro ranuras, de la 3 a la 0
+L 0x901B otra_subranura Y sus cuatro subranuras, de la 3 a la 0
+L 0x9043 hay_ram La ranura vale: a copiar el lector
+= 0x9010 |cuatro ranuras||la ranura, de 3 a 0||bit 7: con subranura||cuatro subranuras
+= 0x901D la subranura|quita la anterior||a los bits 2 y 3|||la pagina 1|la pone
+= 0x902C prueba la primera direccion|10101010|lo escribe|lo dobla en A|y en la memoria|iguales: es RAM|
+= 0x9039 |||||sin RAM en ninguna: reinicia
+= 0x9043 tira los tres datos guardados||||desde el propio cargador|a 0xE000|192 bytes||sigue en el lector

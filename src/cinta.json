@@ -1,0 +1,46 @@
+{
+ "version": [
+  1,
+  21
+ ],
+ "blocks": [
+  {
+   "id": 53,
+   "head": "5453582e5249505045522020202020200f0000006d616b655453582076302e382e3562",
+   "info": "META TSX.RIPPER = makeTSX v0.8.5b"
+  },
+  {
+   "id": 53,
+   "head": "5453582e4c4f414420202020202020200d000000424c4f4144224341533a222c52",
+   "info": "META TSX.LOAD = BLOAD\"CAS:\",R"
+  },
+  {
+   "id": 53,
+   "head": "544f5345432e4e414d45202020202020570000004f706572612053746f727973202e31202d204c6976696e6773746f6e65205375706f6e676f20283139383729284f7065726120536f667429284553295b215d5b424c4f4144274341532d272c525d5b76302e382e35625d",
+   "info": "META TOSEC.NAME = Opera Storys .1 - Livingstone Supongo (1987)(Opera Soft)(ES)[!][BLOAD'CAS-',R][v0.8.5b]"
+  },
+  {
+   "id": 50,
+   "head": "530009000f4f706572612053746f7279732e2031010a4f7065726120536f6674020a4f7065726120536f667403043139383704026573050467616d650600070008134c6976696e6773746f6e65205375706f6e676f",
+   "info": "ARCHIVE 0x00=Opera Storys. 1 | 0x01=Opera Soft | 0x02=Opera Soft | 0x03=1987 | 0x04=es | 0x05=game | 0x06= | 0x07= | 0x08=Livingstone Supongo"
+  },
+  {
+   "id": 75,
+   "head": "24049a02017834059a022454",
+   "info": "KCS  pause=1060ms pilot=30721x666T bit0=1332T bit1=666T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "data": "block04.raw"
+  },
+  {
+   "id": 75,
+   "head": "e91b9802001e300598022454",
+   "info": "KCS  pause=7145ms pilot=7680x664T bit0=1328T bit1=664T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "data": "block05.raw"
+  },
+  {
+   "id": 75,
+   "head": "0000000000004a05a5022454",
+   "info": "KCS  pause=0ms pilot=0x0T bit0=1354T bit1=677T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "data": "block06.raw"
+  }
+ ]
+}

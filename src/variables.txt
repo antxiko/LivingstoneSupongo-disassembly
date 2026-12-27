@@ -1,0 +1,108 @@
+# las variables del juego: direccion y que guarda
+e000 el mando: arriba, abajo, izquierda, derecha y disparo
+e001 interrupciones que lleva el segundo
+e004 1 se juega, 0 grabacion, 0xFF grabacion acabada
+e005 no 0: el titulo, para salir de la vuelta
+e007 bit 7, hay musica; bit 6, ha pasado un segundo
+e008 las vidas
+e00a la sala
+e00b se pone y no se lee
+e00f la loseta que pisa
+e011 fichas que quedan por mover
+e013 los viveres
+e014 el agua
+e015 cuenta para mover el rio
+e016 lanzas a la vez
+e017 gemas recogidas
+e018 el arma elegida; en los bits altos, cuales estan en el aire
+e019 el arma marcada en el marcador
+e01a como esta el jugador
+e01b fichas del tipo 39 a la vez
+e01c la fuerza del disparo
+e01e en que cuarto de la vuelta va el bumeran
+e020 la tecla de arma pulsada
+e022 cuenta de la plataforma
+e023 columna y fila de la plataforma
+e025 0 no hay plataforma, 1 a la derecha, 2 a la izquierda, 3 baja
+e026 losetas del puente izquierdo
+e027 losetas del puente derecho
+e028 segundos para gastar comida
+e029 cuenta del idolo
+e02a gemas que le quedan por contar al idolo
+e02b vueltas que quedan de este mando grabado
+e02c 0xFF: vuelve de un subterraneo
+e02e numero de dibujo del sprite siguiente
+e02f donde va el dibujo del sprite siguiente
+e031 donde van los atributos del sprite siguiente
+e033 sprites usados en este cuadro
+e034 fichas de losetas en este cuadro
+e035 fichas que quedan por dibujar
+e036 por donde va en la lista
+e038 ancho y alto que tenia la figura
+e03a columnas del rectangulo
+e03b columnas del rectangulo, por ocho
+e03c puntos que hay que correr la figura
+e03d donde se estampa
+e03f filas hasta la loseta siguiente
+e040 columna derecha del rectangulo
+e041 fila de abajo del rectangulo
+e042 filas del rectangulo
+e043 la Y en puntos
+e045 la X en puntos
+e04c la semilla del azar
+e052 para guardar un momento
+e054 para guardar un momento
+e056 para guardar un momento
+e058 para guardar un momento
+e059 para guardar un momento
+e05c fila y columna del cursor
+e05d la fila del cursor
+e05e los puntos
+e062 por donde va en la lista
+e064 ancho de la figura
+e066 alto de la figura
+e068 el recorrido del salto con pertiga
+e06a lo que queda de este cuarto de vuelta
+e06b lo que dura cada cuarto
+e06c las rutinas propias de la sala
+e06e por donde va la grabacion
+e070 que numero de puntos sale
+e072 la ficha de la sala
+e074 la ficha del jugador
+e075 las fichas
+e080 la columna del jugador
+e082 la fila del jugador
+e097 la ficha del bumeran
+e098 las fichas, menos la del jugador
+e0ba la ficha del cuchillo
+e0dd la ficha de la granada
+e100 la ficha de la pertiga
+e123 las siete fichas de los demas
+e218 el final de las fichas
+e219 cuantas fichas hay en la lista
+e21a la lista de fichas
+e232 las cifras de un numero
+e238 por donde entro el jugador
+e23d la entrada guardada
+e243 el canal A
+e25c el canal B
+e275 el canal C
+e28e periodo del ruido, con el bit 7 si ha cambiado
+e28f la mezcla del PSG: registro 7
+e290 que canal se esta tocando
+e291 la pila del canal A
+e29b la pila del canal B
+e2a5 la pila del canal C
+e2ae el mapa de losetas, una antes
+e2af el mapa de losetas de la pantalla
+e2b0 el mapa de losetas de la pantalla
+e4ef la fila 18 del mapa
+e52e el mapa anterior, una antes
+e52f el mapa anterior, y el sitio donde se montan las figuras
+e92f los atributos de los sprites
+e930 los atributos de los sprites
+e9af los dibujos de los sprites
+f3e0 la copia del registro 1 del VDP
+f3eb el color del borde
+fd9f el gancho de la interrupcion
+fda0 el gancho de la interrupcion

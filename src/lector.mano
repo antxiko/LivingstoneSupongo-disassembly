@@ -1,0 +1,24 @@
+B 0xE045 =====  El lector: el juego, de la cinta a la memoria, del final al principio  =====
+L 0xE045 lector Lee los 40.961 bytes de 0xE000 hacia abajo y arranca el juego
+L 0xE056 lee_byte Un byte de la cinta, a su sitio
+L 0xE06A pinta_borde Cambia el color del borde
+L 0xE07E espera_principio 200 bytes de guia y luego hasta el primer 0
+L 0xE080 guia Los 200 bytes
+L 0xE087 busca_cero Hasta el primer 0
+L 0xE08E enciende_motor Arranca el motor de la cinta
+L 0xE093 para_motor Para el motor de la cinta
+L 0xE098 pon_borde Escribe A en el registro 7 del VDP: el color del borde
+L 0xE09F mira_opera Si en la pantalla pone OPERA, pone el truco
+L 0xE0A8 otra_letra Las cinco letras
+D 0xE0BA 0xE0C0 opera Lo que tiene que poner en la pantalla
+= 0xE045 |||||el ultimo byte del juego|40.961 bytes
+= 0xE056 |||||donde toca|los bytes pares y los impares, de dos colores|rojo oscuro||blanco
+= 0xE06D hacia abajo|uno menos|||
+= 0xE074 |||la direccion de arranque del juego, 0x4012|
+= 0xE07E 200 bytes||||
+= 0xE087 lee un byte de la cinta|es la marca?||
+= 0xE08E bit 4 del puerto C a 0||
+= 0xE093 bit 4 del puerto C a 1||
+= 0xE098 el color|registro 7|
+= 0xE09F cinco letras|OPERA|en SCREEN 1, la primera fila, desde la columna 2
+= 0xE0A8 lo que hay en la pantalla|la misma?|no: sin truco||||0xB4FF, en el juego|un 0: las vidas no se acaban|
