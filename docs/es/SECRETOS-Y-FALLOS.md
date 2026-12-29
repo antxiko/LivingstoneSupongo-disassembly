@@ -42,4 +42,4 @@ Con menos de 11 personajes y objetos en pantalla, el juego **pierde el tiempo a 
 - La de Opera Soft y la serie Opera Storys llevan el mismo juego. La copia de 1986 que tenemos trae un byte distinto, en 0x5B8C, dentro de un dibujo; en las demás copias es 0x60 y en esa es 0. Parece un fallo de lectura de esa cinta.
 - La de Philips cambia 12 bytes al final del todo, donde ya no hay juego.
 - La inglesa, *Livingstone, I Presume?*, es otra compilación, y no la hemos desmontado.
-- Hay una versión para MSX2 en disco. **Es otro programa**, y tampoco está aquí.
+- Hay una versión para MSX2 en disco: el mismo juego, a 256 colores. Tiene [su propia web](https://antxiko.github.io/LivingstoneSupongoMSX2-disassembly/es/).
